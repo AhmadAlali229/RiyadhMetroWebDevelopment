@@ -1,0 +1,308 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #e0f7fa; 
+    background-image: url('img/background 3.jpg');
+    background-size: cover;
+    background-attachment:fixed;
+    background-position: center;
+    display: flex;
+    min-height: 100vh;
+    flex-direction: column;
+    overflow-y:auto;	
+}
+html{
+    height: 100%;
+}
+
+/* Header Section */
+#header {
+    background-color: #2d0047; 
+    color: #e0e0e0; 
+    padding: 20px 100px;
+    height: auto;
+}
+
+#logos .logo {
+    height: 120px;
+    margin: 20px ;
+    float: left;
+}
+
+#logos .logo2 {
+    height: 130px;
+    margin: 10px ;
+    float: right;
+}
+
+.signinpage{
+    overflow:hidden;
+}
+
+
+
+#contact {
+    text-align: left;
+    margin-top: 10px;
+    
+}
+
+#contact a {
+    color: #fcfcfc; 
+}
+
+.icon {
+    height: 40px;
+    margin: 0 5px;
+}
+
+/*new nav menu 
+refrence for the designe: https://codepen.io/anon/embed/QpLpOV?height=500&theme-id=1&slug-hash=QpLpOV&default-tab=result#css-box
+*/
+nav {
+    margin: 30px auto 0;
+    position: relative;
+    top: -10px;
+    width: 470px;
+    height: 50px;
+    background-color: #34495e;
+    border-radius: 8px;
+    font-size: 0;
+  }
+  nav a {
+    line-height: 50px;
+    height: 100%;
+    font-size: 15px;
+    display: inline-block;
+    position: relative;
+    z-index: 1;
+    text-decoration: none;
+    text-transform: uppercase;
+    text-align: center;
+    color: white;
+    cursor: pointer;
+  }
+  nav .animation {
+    position: absolute;
+    height: 100%;
+    top: 0;
+    z-index: 0;
+    transition: all .5s ease 0s;
+    border-radius: 8px;
+  }
+  a:nth-child(1) {
+    width: 100px;
+  }
+  a:nth-child(2) {
+    width: 110px;
+  }
+  a:nth-child(3) {
+    width: 100px;
+  }
+  a:nth-child(4) {
+    width: 160px;
+  }
+  a:nth-child(5) {
+    width: 120px;
+  }
+  nav .start-home, a:nth-child(1):hover~.animation {
+    width: 100px;
+    left: 0;
+    background-color: #2d0047;
+  }
+  nav .start-join, a:nth-child(2):hover~.animation {
+    width: 110px;
+    left: 100px;
+    background-color: #2d0047;
+  }
+  nav .start-sign, a:nth-child(3):hover~.animation {
+    width: 100px;
+    left: 210px;
+    background-color: #2d0047;
+  }
+  nav .start-sabic, a:nth-child(4):hover~.animation {
+    width: 160px;
+    left: 310px;
+    background-color: #2d0047;
+  }
+
+/*Old nav menu*/
+
+/*
+#menu {
+    background-color: #430079; 
+    color: #dddddd; 
+    text-align: center;
+    padding: 15px 0;
+}
+
+
+#menu a {
+    color: #d6d6d6; 
+    text-decoration: none;
+    margin: 0 15px;
+}
+
+#menu a:hover {
+    text-decoration:underline;
+}
+*/
+
+/* Main Content Area */
+#content {
+    margin: 60px 100px;
+    padding: 20px;
+    min-height: 400px;
+    background-color: rgb(255, 255, 255 , 0.9);
+    border: 5px solid rgb(76, 76, 76) ; 
+}
+#singin-content {
+    margin: 60px 100px;
+    padding: 20px;
+    min-height: 400px;
+    color: #000000;
+    background-color: rgba(176, 175, 175, 0);
+    border: 5px solid rgba(0, 0, 0, 0) ; 
+}
+
+
+/*editted to stop scrolling*/
+#joinform {
+    color: #000000;
+    margin: 20px 60px; 
+    padding: 10px;
+    bottom: 10px;
+    background-color: rgba(255, 0, 247, 0);
+    border: 5px solid rgba(0, 0, 0, 0); 
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;	
+    align-items: center; /* Center content horizontally */
+    overflow:hidden;
+    min-height:900px;
+}
+
+#joinform h2 {
+    color: #000000;
+}
+#content h1, #content h2 {
+    color: #000000; 
+}
+
+/* Footer Section */
+#footer {
+    background-color: #430079; 
+    color: #eeeeee; 
+    text-align: center;
+    padding: 15px 0;
+    height: 120px;
+    margin-top: auto;
+    
+}
+
+/* Form Styling */
+form {
+    background-color: #ffffff;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 25px;
+    width: 100%;
+    max-width: 550px;
+    margin: 20px auto;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+form h2 {
+    text-align: center;
+    color: #00796b; 
+}
+
+form label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+    text-align: left;
+}
+
+form input[type="text"],
+form input[type="number"],
+form input[type="password"],
+form input[type="file"] {
+    width: 85%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+form button {
+    background-color: #430079; 
+    color: #ffffff; 
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    display: block;
+    margin: 0 auto;
+}
+
+form button:hover {
+    background-color: #ececec;
+    color: #430079;
+}
+
+/* Image Styling for SABIC Station */
+.station-image {
+    width: 90%;
+    max-width: 450px;
+    margin: 20px auto;
+    display: block;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+
+
+
+/* pics */
+
+
+#success-message {
+    display: none;
+    color: white;
+    font-weight: bold;
+    background-color:#36D7B7;
+    padding:10px;
+    text-align:center;
+}
+
+
+.back-to-top {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 15px;
+    background-color: #1a0030;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.back-to-top:hover {
+    color: #fafafa;
+    text-align: center;
+}
+
+input[type="password"],
+input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    }
